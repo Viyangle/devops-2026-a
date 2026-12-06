@@ -1,0 +1,14 @@
+{
+  "accepted": true,
+  "checks": {
+    "patch_applies": true,
+    "build": true,
+    "test": true,
+    "header_change": true,
+    "header_test": true,
+    "no_missing": true
+  },
+  "error": null,
+  "source_unchanged": false,
+  "rollback": false
+}

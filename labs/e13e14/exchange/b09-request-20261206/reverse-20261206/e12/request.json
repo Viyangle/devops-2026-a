@@ -1,0 +1,12 @@
+{
+  "mode": "e12",
+  "profile": "course",
+  "repo": "/course/data/b09-exchange/repo",
+  "base": "c1df3fe91dbde25cc466a73278b7c8490151a473",
+  "target": "fd712bafa8403f6073bed6297b4bf999b0b3de98",
+  "candidate": "/course/data/b09-exchange/candidate-local.Dockerfile",
+  "expected_output": "12",
+  "build_timeout": 1200,
+  "draft_image_override": "m.daocloud.io/docker.io/library/python@sha256:f82c96458eedc847b233e582eb31336f4954b39cae020b6dcf5b3ed0e5cbcd74",
+  "rebuild_header": "feature.h"
+}

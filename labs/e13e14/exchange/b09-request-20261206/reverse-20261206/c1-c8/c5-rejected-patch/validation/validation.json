@@ -1,0 +1,9 @@
+{
+  "accepted": false,
+  "checks": {
+    "patch_applies": true
+  },
+  "error": "COMMAND_FAILED ['make', 'app']\ncc -O0 -c main.c -o main.o\ncc -O0 -c helper.c -o helper.o\nfalse\nmake: *** [Makefile:8: app] Error 1\n",
+  "source_unchanged": true,
+  "rollback": true
+}

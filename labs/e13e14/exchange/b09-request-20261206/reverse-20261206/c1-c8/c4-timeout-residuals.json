@@ -1,0 +1,11 @@
+{
+  "observed_at_unix": 1796564335.3732634,
+  "task_tokens": [
+    "job-65219065d7ce43f29f4860b1af1938bd",
+    "/root/devops-students/241250014/e13e14/work/a09-b09-exchange-c1c8-01/c4-timeout",
+    "/course/work/a09-b09-exchange-c1c8-01/c4-timeout"
+  ],
+  "docker_clients": [],
+  "running_containers": [],
+  "verify_container_id": null
+}

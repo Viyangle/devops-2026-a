@@ -1,0 +1,117 @@
+{
+  "scope": "paired-exchange",
+  "provider": "B09",
+  "executor": "A09/241250014",
+  "source_url": "https://github.com/Lee-bx-06/devops-2026/tree/fd712bafa8403f6073bed6297b4bf999b0b3de98",
+  "base": "c1df3fe91dbde25cc466a73278b7c8490151a473",
+  "target": "fd712bafa8403f6073bed6297b4bf999b0b3de98",
+  "cases": {
+    "C1": {
+      "status": "PASS",
+      "details": {
+        "a_job_id": "job-4a0433d020274081a6f05dc17cf86563",
+        "b_job_id": "job-6292cde2d8b84a46b7e8fed14d014fc2",
+        "source_report": {
+          "job_id": "job-4a0433d020274081a6f05dc17cf86563",
+          "trace_id": "trace-66116c4b7ce94e1ba4da43902b3594cd",
+          "uri": "artifact://job-4a0433d020274081a6f05dc17cf86563/incremental-check.json",
+          "sha256": "62245e1aaead5349c6c081f6c317e14a40df13b8d2b3d8d2c02ded87f2c90a0a",
+          "bytes": 2550
+        },
+        "transfer_sha256": "ff85f9093035fd7c2d59e32fdd423d9f962326af1a65caca726a1dc7ea1c517f"
+      }
+    },
+    "C2": {
+      "status": "PASS",
+      "details": {
+        "job_id": "job-49658ff1b1e24d6dab9f113ea1d088b2",
+        "error": {
+          "code": "STALE_REPORT",
+          "message": "Report belongs to another commit"
+        }
+      }
+    },
+    "C3": {
+      "status": "PASS",
+      "details": {
+        "original_sha256": "ff85f9093035fd7c2d59e32fdd423d9f962326af1a65caca726a1dc7ea1c517f",
+        "changed_sha256": "d77a93387b616ac88a876c840507fe3c91466485e24782020cf785f5126143ca",
+        "declared_sha256": "ff85f9093035fd7c2d59e32fdd423d9f962326af1a65caca726a1dc7ea1c517f",
+        "error": {
+          "code": "ARTIFACT_HASH_MISMATCH",
+          "message": "Artifact content changed during transfer"
+        }
+      }
+    },
+    "C4": {
+      "status": "PASS",
+      "details": {
+        "outer_status": "TIMED_OUT",
+        "inner_status": "TIMED_OUT",
+        "error": {
+          "code": "DRAFT_FAILED",
+          "message": "Docker client command exceeded 0.01s"
+        }
+      }
+    },
+    "C5": {
+      "status": "PASS",
+      "details": {
+        "validation": {
+          "accepted": false,
+          "checks": {
+            "patch_applies": true
+          },
+          "error": "COMMAND_FAILED ['make', 'app']\ncc -O0 -c main.c -o main.o\ncc -O0 -c helper.c -o helper.o\nfalse\nmake: *** [Makefile:8: app] Error 1\n",
+          "source_unchanged": true,
+          "rollback": true
+        },
+        "before": {
+          "head": "fd712bafa8403f6073bed6297b4bf999b0b3de98",
+          "makefile_sha256": "9e76b790d6ac37d454dbd867fa4806f1a5680a76f371707104adee0132fd0edc"
+        },
+        "after": {
+          "head": "fd712bafa8403f6073bed6297b4bf999b0b3de98",
+          "makefile_sha256": "9e76b790d6ac37d454dbd867fa4806f1a5680a76f371707104adee0132fd0edc"
+        }
+      }
+    },
+    "C6": {
+      "status": "PASS",
+      "details": {
+        "hit_exit": 1,
+        "clean_exit": 0,
+        "before_sha256": "6ddf8e2d49517c6ccfb281778e657b566f577063a3fc6977455f7073b5de4cc3",
+        "after_sha256": "7d1445e1f91314e0b0577e5968c987d19f835d0f509140d83b7b56cd344f6b47"
+      }
+    },
+    "C7": {
+      "status": "PASS",
+      "details": {
+        "failed_job_id": "job-08c73f6d641146a9a50bda3eeb07e6ab",
+        "successful_job_id": "job-5981a5b3e29a4eae8fa4e6e45cffa9e2",
+        "successful_artifacts_checked": 85
+      }
+    },
+    "C8": {
+      "status": "PASS",
+      "details": {
+        "job_id": "job-85e7541b30114435afed6c3c353e849c",
+        "trace_id": "trace-7659425e5b00431e92672b40e18586a3",
+        "conflict": {
+          "error": "IDEMPOTENCY_CONFLICT"
+        },
+        "final_state": {
+          "schema_version": "e11e12-1",
+          "job_id": "job-85e7541b30114435afed6c3c353e849c",
+          "trace_id": "trace-7659425e5b00431e92672b40e18586a3",
+          "status": "SUCCEEDED",
+          "idempotency_key": "e13-c5b9808383f54efe94ceed9aa4f39e03",
+          "request_hash": "aa56be065aa7764d3cc5d36b5c5bb76161ab34b928cd6d4596b8914fa140070f"
+        }
+      }
+    }
+  },
+  "source_unchanged": true,
+  "all_passed": true
+}

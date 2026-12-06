@@ -1,0 +1,11 @@
+--- a/Makefile
++++ b/Makefile
+@@ -8,7 +8,7 @@
+ 	$(CC) $(CFLAGS) -o $@ main.o helper.o
+ 
+ # Deliberately still omits feature.h.
+-main.o: $(SOURCES) config.h
++main.o: $(SOURCES) config.h feature.h helper.h
+ 	$(CC) $(CFLAGS) -c main.c -o main.o
+ 
+ helper.o: helper.c helper.h
