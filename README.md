@@ -98,13 +98,14 @@ main 必需检查共五项且均为 strict：`e7-a-quality-gate`、`e8e10-qualit
 - 实验包经 [PR #15](https://github.com/Viyangle/devops-2026-a/pull/15) 合入 `main`（合并提交 `4843fec`）：`labs/e13e14/`、`.github/workflows/e13e14.yml`；对 `labs/e11e12` 的改动均为可选参数或新增 profile。
 - E13：C1–C8（正常任务、旧报告、传输哈希、超时、错误补丁回滚、假密钥、失败隔离、幂等）在 A09 自建项目与 B09 公开项目上各跑 8/8；教师发放的 jsmn、inih、tiny-AES-c 五阶段通过，各 182 产物。
 - E14：四容器（BuildChecker/EChecker/DRAFT/MDFixer）经 HTTP 跑通五阶段，固定样例 164、A09 183、B09 193、恢复 164 产物；0.01s 构建时限进入 `TIMED_OUT`/`DRAFT_FAILED`。
-- **门禁待签收**：配对组 B09 无 E11—E14 产物，正式回执见 [Issue #16](https://github.com/Viyangle/devops-2026-a/issues/16)；适配范围待组员补公开（[Issue #17](https://github.com/Viyangle/devops-2026-a/issues/17)）；教师隐藏测试未执行；`v0.9-rc` 未创建。
+- **门禁待签收**：配对组 B09 已在 2026-12-02 至 12-06 交付 E11—E12（`main` = `2934b12`），E13/E14 在其 [PR #66](https://github.com/Lee-bx-06/devops-2026/pull/66)（目标分支需改指 `main`）；正式回执见 [Issue #16](https://github.com/Viyangle/devops-2026-a/issues/16)，交换包与请求见 [E13 跨组回执请求](docs/E13-E14-跨组回执请求.md)。适配范围已由组员补齐（[PR #21](https://github.com/Viyangle/devops-2026-a/pull/21)，Issue #17 已关闭）；教师隐藏测试未执行；`v0.9-rc` 未创建。
+- A09 交换包随仓库发布：`labs/e13e14/exchange/E13-A09-exchange-241250033-r2.tar.gz`（SHA-256 `e64a0617…`），B09 无需访问 A09 服务器即可复测。
 - 组内交接、验收表与遗留任务见 [E13—E14 小组交接与验收](docs/E13-E14小组交接与验收.md)；组长记录在 [docs/students/241250014/e13-e14](docs/students/241250014/e13-e14/README.md)。
 
 | 姓名 | 学号 | 分支 | 状态 | PR |
 |---|---|---|---|---|
 | 殷晓瑞（组长） | 241250014 | `student/241250014/e13-e14` | 已合入 main，合并提交 `da7d3c7` | [#18](https://github.com/Viyangle/devops-2026-a/pull/18) |
-| 谢浩天 | 241250033 | `student/241250033/e13-e14` | 已合入 main，合并提交 `4843fec` | [#15](https://github.com/Viyangle/devops-2026-a/pull/15) |
+| 谢浩天 | 241250033 | `student/241250033/e13-e14` | 已合入 main，合并提交 `4843fec`；适配范围补录 `c9356c1` | [#15](https://github.com/Viyangle/devops-2026-a/pull/15) · [#21](https://github.com/Viyangle/devops-2026-a/pull/21) |
 | 朱鸣涛 | 241250048 | — | 未参与 E11—E14 | — |
 
 ## 个人实验提交

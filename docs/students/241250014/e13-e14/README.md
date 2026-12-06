@@ -63,11 +63,16 @@ docker compose -f labs/e13e14/compose.yaml -p e14-a09-241250014 logs --no-color 
 docker compose -f labs/e13e14/compose.yaml -p e14-a09-241250014 down
 ```
 
-证据归档：`lab13-14/submissions/A09-E13-E14-20261127/`；服务器归档
-`/root/devops-submissions/241250014/E13-E14-241250014-20261127.tar.gz`。
+证据归档：`lab13-14/submissions/A09-E13-E14-20261127/`（证据包，SHA-256 不变）；
+2026-12-06 的组级记录、交换包与回执请求另见 `lab13-14/submissions/A09-E13-E14-20261206/`。
+服务器归档 `/root/devops-submissions/241250014/E13-E14-241250014-20261127.tar.gz`。
 
 ## 边界
 
 - 代码合并、本地/服务器复跑都不等于 E13 门禁通过：B09 独立回执与教师隐藏测试仍未完成。
+  2026-12-06：B09 已交付 E11—E12（`main` = `2934b12`），E13/E14 在其 PR #66；A09 交换包已发布到
+  `labs/e13e14/exchange/`，回执请求见 [E13—E14 跨组回执请求](../../E13-E14-跨组回执请求.md)。
 - `v0.9-rc` 未创建；E14 状态为“候选待发布”。
-- 教师原始候选只装 `build-essential`，需要派生含 `git`、`strace` 的 runtime 候选，详见交叉测试记录。
+- 教师原始候选只装 `build-essential`，需要派生含 `git`、`strace` 的 runtime 候选，详见交叉测试记录
+  （已由组员 PR #21 公开，Issue #17 关闭）。
+- 组员适配范围公开后 `main` = `c9356c1`，五项必需检查全绿。
