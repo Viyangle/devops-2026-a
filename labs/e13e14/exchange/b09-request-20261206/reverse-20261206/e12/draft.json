@@ -1,0 +1,92 @@
+{
+  "schema_version": "e11e12-1",
+  "job_id": "job-7e53f4a4e1704ad290f281ac123db2b8",
+  "trace_id": "trace-9567b65d501d4fcc8c9cb18eaf29ca56",
+  "kind": "draft",
+  "commit": "fd712bafa8403f6073bed6297b4bf999b0b3de98",
+  "status": "SUCCEEDED",
+  "data": {
+    "status": "SUCCEEDED",
+    "detector": "DRAFT_TEACHING_REPLAY",
+    "trace_id": "e6-b-2bab3891d2044b88a84be48f63ba7d32",
+    "candidate_source": "Manual model response replay; no model/API call in this command",
+    "candidate_sha256": "e440897e7f112d3b4ee28edb45a082d8a3e98a7a9d57d34f06cd8252a1918599",
+    "attempts": [
+      {
+        "iteration": 1,
+        "tag": "e6-draft-replay:2bab3891d2044b88a84be48f63ba7d32-1",
+        "command": [
+          "docker",
+          "build",
+          "--progress=plain",
+          "-f",
+          "/course/work/a09-b09-exchange-e12-local3-01/draft-build/iter-01/Dockerfile",
+          "-t",
+          "e6-draft-replay:2bab3891d2044b88a84be48f63ba7d32-1",
+          "/course/work/a09-b09-exchange-e12-local3-01/draft-build/project"
+        ],
+        "build_exit_code": 1,
+        "failure_class": "MISSING_MAKE"
+      },
+      {
+        "iteration": 2,
+        "tag": "e6-draft-replay:2bab3891d2044b88a84be48f63ba7d32-2",
+        "command": [
+          "docker",
+          "build",
+          "--progress=plain",
+          "-f",
+          "/course/work/a09-b09-exchange-e12-local3-01/draft-build/iter-02/Dockerfile",
+          "-t",
+          "e6-draft-replay:2bab3891d2044b88a84be48f63ba7d32-2",
+          "/course/work/a09-b09-exchange-e12-local3-01/draft-build/project"
+        ],
+        "build_exit_code": 0,
+        "image_id": "sha256:0332a467b11c24071f11fd9f44ccd68b80457679e6b4efefe925f001e6b881a5"
+      }
+    ],
+    "source_base_image": "python:3.13-slim@sha256:70729b46c69b4f1e97c4822c1af3df53a1476cf5ddc6c087c0c10bc3a5678c2f",
+    "effective_base_image": "m.daocloud.io/docker.io/library/python@sha256:f82c96458eedc847b233e582eb31336f4954b39cae020b6dcf5b3ed0e5cbcd74",
+    "effective_candidate_sha256": "a90e0f3f15f447dac4df847eb20ad875ce57d33fa93b7af6b20e8aea8e4965e7",
+    "input_sha256": {
+      ".gitignore": "d7bfd39146ded6c9700eb81300e82345464db46cda1e775b8a114a811311bafe",
+      "Dockerfile.broken": "81bd8399cebecef607e0bda2bfd962e8163588c1ca699fbfb1edf27992bc8ff2",
+      "Makefile": "9e76b790d6ac37d454dbd867fa4806f1a5680a76f371707104adee0132fd0edc",
+      "config.h": "7c6cf8b86288fda770dffa103a6f8a050f3d92e9db410bf4b1a18728f0870e73",
+      "feature.h": "d152792215e983e4cfefcfbc34dabe4208fbd0ba389c6118993d9a2abfe89630",
+      "helper.c": "e56944e6859c61f2cef0b641c46f7ee7458428b2146b329fc11e5ee295d87e00",
+      "helper.h": "01def2f2d923e5040f264ae12cda5b91e0cfc00e39cb5f833a88770d039b6c49",
+      "main.c": "9e396f9c11eb618298200a7e7215082cf576ab91d52ce4e886eecb8a62d896f0"
+    },
+    "verification": {
+      "command": [
+        "docker",
+        "run",
+        "--rm",
+        "--network",
+        "none",
+        "--cpus",
+        "1",
+        "--memory",
+        "128m",
+        "--pids-limit",
+        "64",
+        "--cidfile",
+        "/course/work/a09-b09-exchange-e12-local3-01/draft-build/verify-container-id.txt",
+        "sha256:0332a467b11c24071f11fd9f44ccd68b80457679e6b4efefe925f001e6b881a5"
+      ],
+      "exit_code": 0,
+      "expected_output": "12",
+      "actual_output": "12\n",
+      "output_matches": true
+    },
+    "elapsed_ms": 1096
+  },
+  "artifacts": [
+    {
+      "uri": "artifact://job-7e53f4a4e1704ad290f281ac123db2b8/draft-build/result.json",
+      "sha256": "8c1eccccfdc12772a7320c9bf508f7fa5c1ebe0986da875fd1ad6a682f90d48c",
+      "bytes": 2987
+    }
+  ]
+}

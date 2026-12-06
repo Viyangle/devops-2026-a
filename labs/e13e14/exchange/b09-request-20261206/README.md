@@ -87,7 +87,20 @@
 
 A09 的对口径说明：这一步正是 Issue #16 要求的“B09 对本轮 A09 项目与报告的独立复测回执”。
 
-## 5. 校验
+## 5. 反向执行结果（2026-12-06 晚，B09 口径 B）
+
+B09 随后按口径 B 发布了 `e13/exchange-b09/`（`course` profile，base `c1df3fe…` → target `fd712ba…`，
+预期输出 `12`）并对 A09 项目出具了反向回执（SUPPORTED、C1–C8 8/8）。A09 已完成 B09 一侧：
+
+| 项 | 结果 |
+| --- | --- |
+| E11-A | `SUCCEEDED`，job `job-03ba411144124c39a9113ea3a4f765a9`，85 产物；新增 `MISSING(main.o→feature.h)`，复用 `main.o/helper.o` |
+| E12 | `SUCCEEDED`，job `job-7e53f4a4e1704ad290f281ac123db2b8`，161 产物，五阶段，`validation` 六项全 true |
+| C1–C8 | 8/8 `PASS`，`source_unchanged=true` |
+
+证据、原始/派生请求与适配说明见 [`reverse-20261206/`](reverse-20261206/README.md)。
+
+## 6. 校验
 
 ```bash
 sha256sum -c SHA256SUMS

@@ -1,0 +1,11 @@
+{
+  "observed_at_unix": 1796564337.4666812,
+  "task_tokens": [
+    "job-08c73f6d641146a9a50bda3eeb07e6ab",
+    "/root/devops-students/241250014/e13e14/work/a09-b09-exchange-c1c8-01/c7-failed",
+    "/course/work/a09-b09-exchange-c1c8-01/c7-failed"
+  ],
+  "docker_clients": [],
+  "running_containers": [],
+  "verify_container_id": null
+}

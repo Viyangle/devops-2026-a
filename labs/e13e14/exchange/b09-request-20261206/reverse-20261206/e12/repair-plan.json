@@ -1,0 +1,12 @@
+[
+  {
+    "target": "main.o",
+    "dependency": "feature.h",
+    "style": "mixed"
+  },
+  {
+    "target": "main.o",
+    "dependency": "helper.h",
+    "style": "mixed"
+  }
+]

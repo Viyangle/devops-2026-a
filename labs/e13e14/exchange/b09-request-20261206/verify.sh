@@ -76,6 +76,29 @@ for f in README.md TARGET-1829fa2-UNAVAILABLE.md a09-project/SCOPE.md \
   [ -f "$f" ] && ok "存在 $f" || bad "缺失 $f"
 done
 
+# 6. 反向执行证据（2026-12-06）
+PYBIN=$(command -v python3 || command -v python || true)
+if [ -n "$PYBIN" ]; then
+  "$PYBIN" - <<'PYCODE'
+import json
+e11 = json.load(open("reverse-20261206/e11-a/result.json", encoding="utf-8"))
+assert e11["status"] == "SUCCEEDED", e11["status"]
+assert e11["job_id"] == "job-03ba411144124c39a9113ea3a4f765a9"
+assert [s["name"] for s in e11["stages"]] == ["full-check", "incremental-check"]
+e12 = json.load(open("reverse-20261206/e12/result.json", encoding="utf-8"))
+assert e12["status"] == "SUCCEEDED", e12["status"]
+assert [s["name"] for s in e12["stages"]] == ["draft", "full-check", "incremental-check", "repair", "recheck"]
+v = json.load(open("reverse-20261206/e12/validation/validation.json", encoding="utf-8"))
+assert v["accepted"] and all(v["checks"].values()), v
+c = json.load(open("reverse-20261206/c1-c8/summary.json", encoding="utf-8"))
+assert c["all_passed"] is True and c["source_unchanged"] is True
+assert all(x["status"] == "PASS" for x in c["cases"].values())
+PYCODE
+  [ $? -eq 0 ] && ok "反向执行结果（E11-A/E12/C1–C8）" || bad "反向执行结果校验失败"
+else
+  bad "缺少 python，反向结果校验跳过"
+fi
+
 echo
 if [ "$fail" -eq 0 ]; then echo "ALL CHECKS PASSED"; else echo "SOME CHECKS FAILED"; fi
 exit "$fail"
