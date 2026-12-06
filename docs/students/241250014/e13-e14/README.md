@@ -75,4 +75,4 @@ docker compose -f labs/e13e14/compose.yaml -p e14-a09-241250014 down
 - `v0.9-rc` 未创建；E14 状态为“候选待发布”。
 - 教师原始候选只装 `build-essential`，需要派生含 `git`、`strace` 的 runtime 候选，详见交叉测试记录
   （已由组员 PR #21 公开，Issue #17 关闭）。
-- 组员适配范围公开后 `main` = `c9356c1`，五项必需检查全绿。
+- 组员适配范围公开后，PR #21（适配范围）与 #22（组级记录与交换包）合入，`main` 上五项必需检查全绿。
