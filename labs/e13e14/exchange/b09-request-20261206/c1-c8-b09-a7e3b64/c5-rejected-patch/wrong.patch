@@ -1,0 +1,11 @@
+--- a/Makefile
++++ b/Makefile
+@@ -8,7 +8,7 @@
+ all: $(TARGET)
+ 
+ $(TARGET): $(OBJECTS)
+-	$(CC) $(CFLAGS) -o $@ $(OBJECTS)
++	false
+ 
+ main.o: main.c helper.h
+ 	$(CC) $(CFLAGS) -c main.c

@@ -1,0 +1,14 @@
+{
+  "mode": "e11-b",
+  "repo": "/course/data/b09/repo",
+  "base": "30ffe4c41492334478a2446a8be0662d3f31d478",
+  "target": "30ffe4c41492334478a2446a8be0662d3f31d478",
+  "candidate": "/course/data/b09/candidate-course-mirror.Dockerfile",
+  "expected_output": "hello E3",
+  "build_timeout": 300,
+  "draft_image_override": "m.daocloud.io/docker.io/library/python@sha256:f82c96458eedc847b233e582eb31336f4954b39cae020b6dcf5b3ed0e5cbcd74",
+  "project_subdir": "fixtures/e11e12-b1-real",
+  "profile": "b09-greeting",
+  "fixed_report": "/course/work/e13-241250014-b09-01/handoff/fixed-md.json",
+  "fixed_report_sha256": "b429b06b96d3e442256acfd6fcffae3c1b19dc671da2187dbbad4788e494fc57"
+}

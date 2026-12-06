@@ -1,0 +1,42 @@
+{
+  "schema_version": "e11e12-1",
+  "job_id": "job-f26c7a8be05b4e0dbf216fa24cc49f70",
+  "trace_id": "trace-6b28c0aefe554ad7b42dc42d1664d8f0",
+  "status": "SUCCEEDED",
+  "stages": [
+    {
+      "name": "draft",
+      "artifact": {
+        "uri": "artifact://job-f26c7a8be05b4e0dbf216fa24cc49f70/draft.json",
+        "sha256": "975d40c1a4266e30523887efb28711a5a60dcff2982c35fb455999a0a85dfc1e",
+        "bytes": 3726
+      }
+    },
+    {
+      "name": "fixed-md",
+      "artifact": {
+        "uri": "artifact://job-f26c7a8be05b4e0dbf216fa24cc49f70/fixed-md.json",
+        "sha256": "ea1bf2d7f1151905930c422e0993765f4a1dab6b51379a35447b1310044785b9",
+        "bytes": 2535
+      }
+    },
+    {
+      "name": "repair",
+      "artifact": {
+        "uri": "artifact://job-f26c7a8be05b4e0dbf216fa24cc49f70/repair.json",
+        "sha256": "e58bb5530f88f45a350284edec88ad37bfaaf7a49b863bbb6f86548362e33b80",
+        "bytes": 1009
+      }
+    },
+    {
+      "name": "recheck",
+      "artifact": {
+        "uri": "artifact://job-f26c7a8be05b4e0dbf216fa24cc49f70/recheck.json",
+        "sha256": "819cb1c5b28b1618441335ebf1c8bc119fa88a2fb4179bb6afe3fa8c0db81fc2",
+        "bytes": 1133
+      }
+    }
+  ],
+  "base_commit": "30ffe4c41492334478a2446a8be0662d3f31d478",
+  "target_commit": "a7e3b644ca9b1b9d0b26bd41e839fcbf5ea1c293"
+}

@@ -1,0 +1,117 @@
+{
+  "schema_version": "e11e12-1",
+  "job_id": "job-8d78d65a815745489f94cb088eb2f87e",
+  "trace_id": "trace-f3498cfd9ca844ff924cd615959a638b",
+  "kind": "incremental-check",
+  "commit": "a7e3b644ca9b1b9d0b26bd41e839fcbf5ea1c293",
+  "status": "SUCCEEDED",
+  "data": {
+    "schema_version": "e8e10-1",
+    "profile": "GCC_LOCAL_HEADERS_EXPLICIT_MAKE",
+    "commit": "a7e3b644ca9b1b9d0b26bd41e839fcbf5ea1c293",
+    "key": {
+      "directives": {
+        "config.h": [
+          "#ifndef CONFIG_H",
+          "#define CONFIG_H",
+          "#define APP_MESSAGE \"hello E3\"",
+          "#endif"
+        ],
+        "extra.h": [
+          "#ifndef EXTRA_H",
+          "#define EXTRA_H",
+          "#define OUTPUT_ENABLED 1",
+          "#endif"
+        ],
+        "helper.c": [
+          "#include \"helper.h\"",
+          "#include \"config.h\""
+        ],
+        "helper.h": [
+          "#ifndef HELPER_H",
+          "#define HELPER_H",
+          "#endif"
+        ],
+        "main.c": [
+          "#include <stdio.h>",
+          "#include \"extra.h\"",
+          "#include \"helper.h\""
+        ]
+      },
+      "recipes": [
+        "\t$(CC) $(CFLAGS) -o $@ $(OBJECTS)",
+        "\t$(CC) $(CFLAGS) -c main.c",
+        "\t$(CC) $(CFLAGS) -c helper.c",
+        "\t@test \"$$(./$(TARGET))\" = \"hello E3\"",
+        "\trm -f $(TARGET) $(OBJECTS)"
+      ],
+      "flags": [
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Werror"
+      ],
+      "compiler": "gcc (Debian 14.2.0-19) 14.2.0",
+      "targets": {
+        "main.o": "main.c",
+        "helper.o": "helper.c"
+      }
+    },
+    "actual": {
+      "main.o": [
+        "extra.h",
+        "helper.h",
+        "main.c"
+      ],
+      "helper.o": [
+        "config.h",
+        "helper.c",
+        "helper.h"
+      ]
+    },
+    "declared": {
+      "main.o": [
+        "helper.h",
+        "main.c"
+      ],
+      "helper.o": [
+        "config.h",
+        "helper.c",
+        "helper.h"
+      ]
+    },
+    "findings": [
+      {
+        "type": "MISSING",
+        "target": "main.o",
+        "dependency": "extra.h"
+      }
+    ],
+    "added": [
+      [
+        "MISSING",
+        "main.o",
+        "extra.h"
+      ]
+    ],
+    "resolved": [],
+    "refreshed": [
+      "main.o",
+      "helper.o"
+    ],
+    "reused": [],
+    "elapsed_s": 0.014579128939658403
+  },
+  "artifacts": [
+    {
+      "uri": "artifact://job-8d78d65a815745489f94cb088eb2f87e/incremental-report.json",
+      "sha256": "a3b4d07dff908595c73528490555a56e3135d9d288fe5e0fa555d6f01177a368",
+      "bytes": 1864
+    },
+    {
+      "uri": "artifact://job-8d78d65a815745489f94cb088eb2f87e/target-full/findings.json",
+      "sha256": "50a4e027da27c9c0a85a3c0f1b8784c9a6df37abfc0db00450b5ae15a42bc093",
+      "bytes": 2272
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "argv": [
+    "docker",
+    "run",
+    "--rm",
+    "--network",
+    "none",
+    "--user",
+    "0:0",
+    "-e",
+    "HOME=/tmp",
+    "-e",
+    "PYTHONDONTWRITEBYTECODE=1",
+    "-v",
+    "/root/devops-students/241250014/e13e14:/course",
+    "-w",
+    "/course",
+    "course-e11e12:241250014",
+    "python3",
+    "labs/e13e14/verify_exchange.py",
+    "--patch-case",
+    "/course/work/e13-241250014-b09-01/c5-rejected-patch/spec.json"
+  ],
+  "exit_code": 0,
+  "started_at_unix": 1795762507.370922,
+  "ended_at_unix": 1795762507.9324224
+}

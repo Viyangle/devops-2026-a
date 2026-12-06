@@ -1,0 +1,30 @@
+{
+  "image_id": "sha256:4beb8363dfd6d2f231dd14a709a40ccc09052ba1dca3a8d422ccd5f69ca5c537",
+  "command": [
+    "docker",
+    "run",
+    "--rm",
+    "--name",
+    "job-f26c7a8be05b4e0dbf216fa24cc49f70-execution",
+    "--network",
+    "none",
+    "--cap-add",
+    "SYS_PTRACE",
+    "--user",
+    "0:0",
+    "-e",
+    "HOME=/tmp",
+    "-e",
+    "PYTHONDONTWRITEBYTECODE=1",
+    "-v",
+    "/root/devops-students/241250014/e13e14/labs:/course/labs:ro",
+    "-v",
+    "/root/devops-students/241250014/e13e14/work/e13-241250014-b09-01/c1-b:/evidence",
+    "--entrypoint",
+    "python3",
+    "sha256:4beb8363dfd6d2f231dd14a709a40ccc09052ba1dca3a8d422ccd5f69ca5c537",
+    "/course/labs/e11e12/pipeline.py",
+    "--resume",
+    "/evidence"
+  ]
+}

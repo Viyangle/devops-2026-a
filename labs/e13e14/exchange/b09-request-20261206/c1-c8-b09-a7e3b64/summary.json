@@ -1,0 +1,117 @@
+{
+  "scope": "paired-exchange",
+  "provider": "B09",
+  "executor": "A09 / 241250014",
+  "source_url": "https://github.com/llxxy-cn/devops-b09/tree/a7e3b644ca9b1b9d0b26bd41e839fcbf5ea1c293/fixtures/e11e12-b1-real",
+  "base": "30ffe4c41492334478a2446a8be0662d3f31d478",
+  "target": "a7e3b644ca9b1b9d0b26bd41e839fcbf5ea1c293",
+  "cases": {
+    "C1": {
+      "status": "PASS",
+      "details": {
+        "a_job_id": "job-a7d60a846b684c5d9267fcd7db0195c5",
+        "b_job_id": "job-f26c7a8be05b4e0dbf216fa24cc49f70",
+        "source_report": {
+          "job_id": "job-a7d60a846b684c5d9267fcd7db0195c5",
+          "trace_id": "trace-7bbdd20ad7ee4fb69af7c394156a1bd5",
+          "uri": "artifact://job-a7d60a846b684c5d9267fcd7db0195c5/incremental-check.json",
+          "sha256": "1ed0be107946557af20dfe6ec8f0a9b81a42260ef1ea93df29df8c9ef12240ef",
+          "bytes": 2755
+        },
+        "transfer_sha256": "b429b06b96d3e442256acfd6fcffae3c1b19dc671da2187dbbad4788e494fc57"
+      }
+    },
+    "C2": {
+      "status": "PASS",
+      "details": {
+        "job_id": "job-53c54a5d606548a6a7ce57abab0c1678",
+        "error": {
+          "code": "STALE_REPORT",
+          "message": "Report belongs to another commit"
+        }
+      }
+    },
+    "C3": {
+      "status": "PASS",
+      "details": {
+        "original_sha256": "b429b06b96d3e442256acfd6fcffae3c1b19dc671da2187dbbad4788e494fc57",
+        "changed_sha256": "1bd9d9d72fe07609ab24b0dbc33f06f5b5a581402c9c822022cc1b32d9971486",
+        "declared_sha256": "b429b06b96d3e442256acfd6fcffae3c1b19dc671da2187dbbad4788e494fc57",
+        "error": {
+          "code": "ARTIFACT_HASH_MISMATCH",
+          "message": "Artifact content changed during transfer"
+        }
+      }
+    },
+    "C4": {
+      "status": "PASS",
+      "details": {
+        "outer_status": "TIMED_OUT",
+        "inner_status": "TIMED_OUT",
+        "error": {
+          "code": "DRAFT_FAILED",
+          "message": "Docker client command exceeded 0.01s"
+        }
+      }
+    },
+    "C5": {
+      "status": "PASS",
+      "details": {
+        "validation": {
+          "accepted": false,
+          "checks": {
+            "patch_applies": true
+          },
+          "error": "COMMAND_FAILED ['make', 'app']\ncc -std=c11 -Wall -Wextra -Werror -c main.c\ncc -std=c11 -Wall -Wextra -Werror -c helper.c\nfalse\nmake: *** [Makefile:11: app] Error 1\n",
+          "source_unchanged": true,
+          "rollback": true
+        },
+        "before": {
+          "head": "a7e3b644ca9b1b9d0b26bd41e839fcbf5ea1c293",
+          "makefile_sha256": "1cadea746eca417a58a96057feb906ee36a4ad666851cd2ed095186677646643"
+        },
+        "after": {
+          "head": "a7e3b644ca9b1b9d0b26bd41e839fcbf5ea1c293",
+          "makefile_sha256": "1cadea746eca417a58a96057feb906ee36a4ad666851cd2ed095186677646643"
+        }
+      }
+    },
+    "C6": {
+      "status": "PASS",
+      "details": {
+        "hit_exit": 1,
+        "clean_exit": 0,
+        "before_sha256": "6ddf8e2d49517c6ccfb281778e657b566f577063a3fc6977455f7073b5de4cc3",
+        "after_sha256": "7d1445e1f91314e0b0577e5968c987d19f835d0f509140d83b7b56cd344f6b47"
+      }
+    },
+    "C7": {
+      "status": "PASS",
+      "details": {
+        "failed_job_id": "job-73f56bdeb889458fbe1c3ef967af1bde",
+        "successful_job_id": "job-8d78d65a815745489f94cb088eb2f87e",
+        "successful_artifacts_checked": 111
+      }
+    },
+    "C8": {
+      "status": "PASS",
+      "details": {
+        "job_id": "job-fc0e259bcc604f7a97745132cbaedf4f",
+        "trace_id": "trace-1920edf65a6843c095106bf629e733a8",
+        "conflict": {
+          "error": "IDEMPOTENCY_CONFLICT"
+        },
+        "final_state": {
+          "schema_version": "e11e12-1",
+          "job_id": "job-fc0e259bcc604f7a97745132cbaedf4f",
+          "trace_id": "trace-1920edf65a6843c095106bf629e733a8",
+          "status": "SUCCEEDED",
+          "idempotency_key": "e13-baf58ab7414a4f6fa810600077a15a78",
+          "request_hash": "5b28eccade97fe6d676ff402793977dc66440e1f4b292de010c1bb2bc7578810"
+        }
+      }
+    }
+  },
+  "source_unchanged": true,
+  "all_passed": true
+}

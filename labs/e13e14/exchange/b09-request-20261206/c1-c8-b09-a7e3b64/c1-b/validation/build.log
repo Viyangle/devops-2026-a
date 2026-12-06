@@ -1,0 +1,4 @@
+rm -f app main.o helper.o
+cc -std=c11 -Wall -Wextra -Werror -c main.c
+cc -std=c11 -Wall -Wextra -Werror -c helper.c
+cc -std=c11 -Wall -Wextra -Werror -o app main.o helper.o

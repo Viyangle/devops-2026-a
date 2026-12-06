@@ -1,0 +1,47 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 556B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for m.daocloud.io/docker.io/library/python@sha256:f82c96458eedc847b233e582eb31336f4954b39cae020b6dcf5b3ed0e5cbcd74
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 59B done
+#3 DONE 0.0s
+
+#4 [1/5] FROM m.daocloud.io/docker.io/library/python@sha256:f82c96458eedc847b233e582eb31336f4954b39cae020b6dcf5b3ed0e5cbcd74
+#4 resolve m.daocloud.io/docker.io/library/python@sha256:f82c96458eedc847b233e582eb31336f4954b39cae020b6dcf5b3ed0e5cbcd74 0.0s done
+#4 DONE 0.0s
+
+#5 [2/5] WORKDIR /work
+#5 CACHED
+
+#6 [3/5] RUN sed -Ei "s|https?://deb.debian.org|https://mirrors.tuna.tsinghua.edu.cn|g" /etc/apt/sources.list.d/debian.sources && apt-get -o APT::Update::Error-Mode=any -o Acquire::ForceIPv4=true update && apt-get -o Acquire::ForceIPv4=true install -y --no-install-recommends gcc make libc6-dev git strace && rm -rf /var/lib/apt/lists/*
+#6 CACHED
+
+#7 [internal] load build context
+#7 transferring context: 260B done
+#7 DONE 0.0s
+
+#8 [4/5] COPY . .
+#8 DONE 0.0s
+
+#9 [5/5] RUN make clean && make && make test
+#9 0.138 rm -f app main.o helper.o
+#9 0.140 cc -std=c11 -Wall -Wextra -Werror -c main.c
+#9 0.290 cc -std=c11 -Wall -Wextra -Werror -c helper.c
+#9 0.305 cc -std=c11 -Wall -Wextra -Werror -o app main.o helper.o
+#9 DONE 0.4s
+
+#10 exporting to image
+#10 exporting layers 0.1s done
+#10 exporting manifest sha256:90ef88724b0cadb4f3ae723c23dfd0e5307d0ce5295ab943c2e94d02ce2984cf 0.0s done
+#10 exporting config sha256:6d0f4c38609c2c6d7a6974c632fdab1ad1a0365d4c5d80f810f3768e3e86e31d done
+#10 exporting attestation manifest sha256:482fc54f1c2ceb400948b36169ca9bd06ca3e1d71ae36f06c7c92f8d754ac2cc
+#10 exporting attestation manifest sha256:482fc54f1c2ceb400948b36169ca9bd06ca3e1d71ae36f06c7c92f8d754ac2cc 0.0s done
+#10 exporting manifest list sha256:4beb8363dfd6d2f231dd14a709a40ccc09052ba1dca3a8d422ccd5f69ca5c537 0.0s done
+#10 naming to docker.io/library/e6-draft-replay:e60a6dda03df494b8685394dbdee198a-2 done
+#10 unpacking to docker.io/library/e6-draft-replay:e60a6dda03df494b8685394dbdee198a-2 0.0s done
+#10 DONE 0.2s

@@ -1,0 +1,24 @@
+IMAGE=course-e11e12:241250014
+{
+  "schema_version": "e11e12-1",
+  "job_id": "job-73f56bdeb889458fbe1c3ef967af1bde",
+  "trace_id": "trace-65fa01b21fcc49dbb4eabfec37731fec",
+  "status": "FAILED",
+  "stages": [],
+  "error": {
+    "code": "COMMAND_FAILED",
+    "message": "git failed; see base-project-resolve.log"
+  },
+  "artifacts": [
+    {
+      "uri": "artifact://job-73f56bdeb889458fbe1c3ef967af1bde/logs/base-project-resolve.log",
+      "sha256": "9b3fab22fc89a33cf7f4e9d08072e43f29c2999ed2af63b6e8417b2ce9d534b4",
+      "bytes": 32
+    },
+    {
+      "uri": "artifact://job-73f56bdeb889458fbe1c3ef967af1bde/request.json",
+      "sha256": "69f6a2b353c87be410c81449366f9c63d2c6795dddec52902904e6580528168d",
+      "bytes": 510
+    }
+  ]
+}

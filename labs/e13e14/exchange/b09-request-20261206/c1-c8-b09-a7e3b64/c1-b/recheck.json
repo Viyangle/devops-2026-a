@@ -1,0 +1,38 @@
+{
+  "schema_version": "e11e12-1",
+  "job_id": "job-f26c7a8be05b4e0dbf216fa24cc49f70",
+  "trace_id": "trace-6b28c0aefe554ad7b42dc42d1664d8f0",
+  "kind": "recheck",
+  "commit": "a7e3b644ca9b1b9d0b26bd41e839fcbf5ea1c293",
+  "status": "SUCCEEDED",
+  "data": {
+    "validation": {
+      "accepted": true,
+      "checks": {
+        "patch_applies": true,
+        "build": true,
+        "test": true,
+        "header_change": true,
+        "header_test": true,
+        "no_missing": true
+      },
+      "error": null,
+      "source_unchanged": false,
+      "rollback": false
+    },
+    "findings": [],
+    "patched_makefile_sha256": "ec336c1830bfacb0c3991efb7d4fef3f2ef8d00d09b678ff728d273f4e4d8b2c"
+  },
+  "artifacts": [
+    {
+      "uri": "artifact://job-f26c7a8be05b4e0dbf216fa24cc49f70/final-full/findings.json",
+      "sha256": "32ab0264723d7de884961e25b41ac0d742900c3cb2561754d6d31df3636ef4c0",
+      "bytes": 1707
+    },
+    {
+      "uri": "artifact://job-f26c7a8be05b4e0dbf216fa24cc49f70/validation/validation.json",
+      "sha256": "8703f4ddb2f01b5c2de425f77969912468382cd8b8572b5dd43ada2e686803d1",
+      "bytes": 248
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": "e11e12-1",
+  "job_id": "job-f26c7a8be05b4e0dbf216fa24cc49f70",
+  "trace_id": "trace-6b28c0aefe554ad7b42dc42d1664d8f0",
+  "kind": "repair",
+  "commit": "a7e3b644ca9b1b9d0b26bd41e839fcbf5ea1c293",
+  "status": "SUCCEEDED",
+  "data": {
+    "edits": [
+      {
+        "target": "main.o",
+        "dependency": "extra.h",
+        "style": "direct"
+      }
+    ],
+    "input_report": {
+      "uri": "artifact://job-f26c7a8be05b4e0dbf216fa24cc49f70/fixed-md.json",
+      "sha256": "ea1bf2d7f1151905930c422e0993765f4a1dab6b51379a35447b1310044785b9",
+      "bytes": 2535
+    }
+  },
+  "artifacts": [
+    {
+      "uri": "artifact://job-f26c7a8be05b4e0dbf216fa24cc49f70/candidate.patch",
+      "sha256": "6fb5dc4d84f5d65bcf7edffae3b7e02acb2259676be2154a1fc947463ee75c69",
+      "bytes": 234
+    },
+    {
+      "uri": "artifact://job-f26c7a8be05b4e0dbf216fa24cc49f70/repair-plan.json",
+      "sha256": "a7ab60220ec3695e8851edeae1632734d7c209262cf52aae7dfeb7bfdac128f7",
+      "bytes": 87
+    }
+  ]
+}

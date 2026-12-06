@@ -1,0 +1,90 @@
+[
+  {
+    "target": "app",
+    "dependency": "helper.o",
+    "kind": "DECLARED",
+    "evidence": {
+      "source": "make_database",
+      "artifact": "make-db.txt",
+      "line": 604,
+      "declaration": "app: main.o helper.o"
+    }
+  },
+  {
+    "target": "app",
+    "dependency": "main.o",
+    "kind": "DECLARED",
+    "evidence": {
+      "source": "make_database",
+      "artifact": "make-db.txt",
+      "line": 604,
+      "declaration": "app: main.o helper.o"
+    }
+  },
+  {
+    "target": "helper.o",
+    "dependency": "config.h",
+    "kind": "DECLARED",
+    "evidence": {
+      "source": "make_database",
+      "artifact": "make-db.txt",
+      "line": 1215,
+      "declaration": "helper.o: helper.c helper.h config.h"
+    }
+  },
+  {
+    "target": "helper.o",
+    "dependency": "helper.c",
+    "kind": "DECLARED",
+    "evidence": {
+      "source": "make_database",
+      "artifact": "make-db.txt",
+      "line": 1215,
+      "declaration": "helper.o: helper.c helper.h config.h"
+    }
+  },
+  {
+    "target": "helper.o",
+    "dependency": "helper.h",
+    "kind": "DECLARED",
+    "evidence": {
+      "source": "make_database",
+      "artifact": "make-db.txt",
+      "line": 1215,
+      "declaration": "helper.o: helper.c helper.h config.h"
+    }
+  },
+  {
+    "target": "main.o",
+    "dependency": "extra.h",
+    "kind": "DECLARED",
+    "evidence": {
+      "source": "make_database",
+      "artifact": "make-db.txt",
+      "line": 1056,
+      "declaration": "main.o: main.c helper.h extra.h"
+    }
+  },
+  {
+    "target": "main.o",
+    "dependency": "helper.h",
+    "kind": "DECLARED",
+    "evidence": {
+      "source": "make_database",
+      "artifact": "make-db.txt",
+      "line": 1056,
+      "declaration": "main.o: main.c helper.h extra.h"
+    }
+  },
+  {
+    "target": "main.o",
+    "dependency": "main.c",
+    "kind": "DECLARED",
+    "evidence": {
+      "source": "make_database",
+      "artifact": "make-db.txt",
+      "line": 1056,
+      "declaration": "main.o: main.c helper.h extra.h"
+    }
+  }
+]
