@@ -39,6 +39,14 @@ class ProfileTests(unittest.TestCase):
         (self.p/'Makefile').write_text((self.p/'Makefile').read_text().replace('-O0','-include unknown.h'))
         with self.assertRaisesRegex(ValueError,'UNSUPPORTED_FLAGS'):scan(self.p)
 
+    def test_conditional_assignment_supported(self):
+        # GNU Make 的 `?=` 条件赋值与 `=` 等价地声明 CFLAGS；跨组项目常用此写法。
+        makefile=(self.p/'Makefile').read_text().replace('CFLAGS = -O0','CFLAGS ?= -O0')
+        (self.p/'Makefile').write_text(makefile);commit(self.p,'conditional CFLAGS')
+        r=scan(self.p)
+        self.assertEqual(r['key']['flags'],'-O0')
+        self.assertEqual(r['actual']['main.o'],['config.h','main.c'])
+
 class StudentE8A241250014(unittest.TestCase):
     """E8 A：先写独立预期，再验证“间接头文件变化”会让历史图失效。"""
 

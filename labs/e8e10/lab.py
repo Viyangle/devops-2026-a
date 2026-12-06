@@ -33,7 +33,7 @@ def commit(p, msg):
 
 def declarations(p, targets=None):
     text=(p/'Makefile').read_text()
-    variables=dict(re.findall(r'^(\w+)\s*=\s*(.*)$',text,re.M))
+    variables=dict(re.findall(r'^(\w+)\s*\??\s*=\s*(.*)$',text,re.M))
     graph={}
     for target in targets if targets is not None else ['main.o','helper.o']:
         m=re.search(r'^'+re.escape(target)+r': ([^\n]*)$',text,re.M)
