@@ -125,7 +125,10 @@ def snapshot(repo, revision, dest, logs, *, subdir=Path(".")):
 def project_profile(request):
     name = request.get("profile", "course")
     if name == "course":
-        return DEFAULT_TARGETS, {}, "app", {}
+        # 外部组项目未必使用课程 fixture 的 config.h=VALUE 语义；允许请求显式指定一个已声明的
+        # 头文件，用“触碰后触发重建且输出不变”来验证头文件变化，而不是重写 config.h。
+        validation = {"rebuild_header": request["rebuild_header"]} if request.get("rebuild_header") else {}
+        return DEFAULT_TARGETS, {}, "app", validation
     if name == "b09-greeting":
         options = {"targets": DEFAULT_TARGETS, "compiler_flags": ["-std=c11", "-Wall", "-Wextra", "-Werror"]}
         return DEFAULT_TARGETS, options, "app", {**options, "rebuild_header": "extra.h"}
