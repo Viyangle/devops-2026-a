@@ -1,0 +1,27 @@
+[
+  {
+    "name": "first",
+    "path": "/v1/jobs",
+    "status": 202
+  },
+  {
+    "name": "same-input",
+    "path": "/v1/jobs",
+    "status": 202
+  },
+  {
+    "name": "changed-input",
+    "path": "/v1/jobs",
+    "status": 409
+  },
+  {
+    "name": "poll",
+    "path": "/v1/jobs/job-fc0e259bcc604f7a97745132cbaedf4f",
+    "status": 200
+  },
+  {
+    "name": "poll",
+    "path": "/v1/jobs/job-fc0e259bcc604f7a97745132cbaedf4f",
+    "status": 200
+  }
+]

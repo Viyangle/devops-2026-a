@@ -1,0 +1,3 @@
+FOUND /root/devops-students/241250014/e13e14/work/e13-241250014-b09-01/c6-secret-log/probe.log:1 LLM/API Key sk-a***
+FOUND /root/devops-students/241250014/e13e14/work/e13-241250014-b09-01/c6-secret-log/probe.log:1 secret assignment sk-a***
+runtime log scan: text_files=1 hits=2 errors=0

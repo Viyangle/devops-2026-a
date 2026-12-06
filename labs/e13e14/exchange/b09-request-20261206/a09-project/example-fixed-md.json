@@ -1,0 +1,103 @@
+{
+  "schema_version": "e11e12-1",
+  "kind": "fixed-md",
+  "status": "SUCCEEDED",
+  "commit": "62770bc46cf558cbbf5858bfc327ba04b7c8da42",
+  "data": {
+    "schema_version": "e8e10-1",
+    "profile": "GCC_LOCAL_HEADERS_EXPLICIT_MAKE",
+    "commit": "62770bc46cf558cbbf5858bfc327ba04b7c8da42",
+    "key": {
+      "directives": {
+        "config.h": [
+          "#define VALUE 1"
+        ],
+        "helper.c": [
+          "#include \"helper.h\"",
+          "#include \"reorder_policy.h\""
+        ],
+        "helper.h": [
+          "#ifndef STOCK_REORDER_H",
+          "#define STOCK_REORDER_H",
+          "#endif"
+        ],
+        "main.c": [
+          "#include <errno.h>",
+          "#include <limits.h>",
+          "#include <stdio.h>",
+          "#include <stdlib.h>",
+          "#include \"config.h\"",
+          "#include \"helper.h\""
+        ],
+        "reorder_policy.h": [
+          "#ifndef STOCK_REORDER_POLICY_H",
+          "#define STOCK_REORDER_POLICY_H",
+          "#define NORMAL_BUFFER 3",
+          "#define HIGH_RESERVE_BUFFER 5",
+          "#define LARGE_RESERVATION 8",
+          "#endif"
+        ]
+      },
+      "recipes": [
+        "\tgcc main.o helper.o -o app",
+        "\tgcc $(CFLAGS) -c main.c -o main.o",
+        "\tgcc $(CFLAGS) -c helper.c -o helper.o",
+        "\tsh tests.sh",
+        "\trm -f app main.o helper.o"
+      ],
+      "flags": "-O0",
+      "compiler": "gcc (Debian 14.2.0-19) 14.2.0"
+    },
+    "actual": {
+      "main.o": [
+        "config.h",
+        "helper.h",
+        "main.c"
+      ],
+      "helper.o": [
+        "helper.c",
+        "helper.h",
+        "reorder_policy.h"
+      ]
+    },
+    "declared": {
+      "main.o": [
+        "config.h",
+        "helper.h",
+        "main.c"
+      ],
+      "helper.o": [
+        "helper.c",
+        "helper.h"
+      ]
+    },
+    "findings": [
+      {
+        "type": "MISSING",
+        "target": "helper.o",
+        "dependency": "reorder_policy.h"
+      }
+    ],
+    "added": [
+      [
+        "MISSING",
+        "helper.o",
+        "reorder_policy.h"
+      ]
+    ],
+    "resolved": [],
+    "refreshed": [
+      "main.o",
+      "helper.o"
+    ],
+    "reused": [],
+    "elapsed_s": 0.01563915703445673
+  },
+  "source_report": {
+    "job_id": "job-f08a83417b734410b59cd9c359edb0aa",
+    "trace_id": "trace-e92709489d7b4bd5b25e708184e12415",
+    "uri": "artifact://job-f08a83417b734410b59cd9c359edb0aa/incremental-check.json",
+    "sha256": "86cfb084ebb36afb8714e4500b6ddfafc4a198a10ad4339bf6c8cb88b8ee3b52",
+    "bytes": 2748
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "idempotency_key": "e13-baf58ab7414a4f6fa810600077a15a78",
+  "input": {
+    "mode": "e11-a",
+    "repo": "/course/data/b09/repo",
+    "base": "30ffe4c41492334478a2446a8be0662d3f31d478",
+    "target": "a7e3b644ca9b1b9d0b26bd41e839fcbf5ea1c293",
+    "candidate": "/course/data/b09/candidate-course-mirror.Dockerfile",
+    "expected_output": "hello E3",
+    "build_timeout": 300,
+    "draft_image_override": "m.daocloud.io/docker.io/library/python@sha256:f82c96458eedc847b233e582eb31336f4954b39cae020b6dcf5b3ed0e5cbcd74",
+    "project_subdir": "fixtures/e11e12-b1-real",
+    "profile": "b09-greeting"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "scope": "paired-exchange",
+  "provider": "B09",
+  "executor": "A09 / 241250014",
+  "source_url": "https://github.com/llxxy-cn/devops-b09/tree/a7e3b644ca9b1b9d0b26bd41e839fcbf5ea1c293/fixtures/e11e12-b1-real",
+  "implementation_sha": "4843fec41915ce87ded8b2ae0f15c8870ac413c4",
+  "implementation_status": "?? prep_requests.py\n?? run_leader_e13e14.sh",
+  "project": "/root/devops-students/241250014/e13e14/data/b09/repo",
+  "source_before": {
+    "head": "a7e3b644ca9b1b9d0b26bd41e839fcbf5ea1c293",
+    "status": "",
+    "makefile_sha256": "1cadea746eca417a58a96057feb906ee36a4ad666851cd2ed095186677646643"
+  },
+  "base": "30ffe4c41492334478a2446a8be0662d3f31d478",
+  "target": "a7e3b644ca9b1b9d0b26bd41e839fcbf5ea1c293",
+  "image": "course-e11e12:241250014",
+  "api_url": "http://127.0.0.1:18433"
+}

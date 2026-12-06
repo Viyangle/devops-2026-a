@@ -1,0 +1,11 @@
+{
+  "status": 409,
+  "headers": {
+    "Server": "BaseHTTP/0.6 Python/3.13.14",
+    "Date": "Fri, 27 Nov 2026 06:55:09 GMT",
+    "Content-Type": "application/json; charset=utf-8"
+  },
+  "body": {
+    "error": "IDEMPOTENCY_CONFLICT"
+  }
+}

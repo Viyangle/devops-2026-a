@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "/usr/bin/python3",
+    "run_e11e12.py",
+    "run",
+    "--request",
+    "/root/devops-students/241250014/e13e14/work/e13-241250014-b09-01/requests/c3-tampered.json",
+    "--out",
+    "/root/devops-students/241250014/e13e14/work/e13-241250014-b09-01/c3-tampered"
+  ],
+  "exit_code": 1,
+  "started_at_unix": 1795762506.1572394,
+  "ended_at_unix": 1795762506.7036474
+}

@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "/usr/bin/python3",
+    "run_e11e12.py",
+    "run",
+    "--request",
+    "/root/devops-students/241250014/e13e14/work/e13-241250014-b09-01/requests/c2-stale.json",
+    "--out",
+    "/root/devops-students/241250014/e13e14/work/e13-241250014-b09-01/c2-stale"
+  ],
+  "exit_code": 1,
+  "started_at_unix": 1795762505.580288,
+  "ended_at_unix": 1795762506.1525068
+}
